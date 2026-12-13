@@ -45,7 +45,7 @@ const PROJECTS = [
     name: "A Little Hug For You",
     category: "Friendship / Kawaii",
     description: "A tiny digital hug filled with adorable bunnies, hearts and sweet animations.",
-    url: "https://github.com/indhulekhaaaa/a-little-hug-for-you",
+    url: "https://indhulekhaaaa.github.io/a-little-hug-for-you/",
     art: "bunny",
     theme: "rose",
     image: ""
@@ -54,7 +54,7 @@ const PROJECTS = [
     name: "Pixel Hearts",
     category: "Y2K / Cybercore",
     description: "A playful interactive digital experience with retro internet-inspired aesthetics.",
-    url: "https://github.com/indhulekhaaaa/pixel-hearts.exe",
+    url: "https://indhulekhaaaa.github.io/pixel-hearts.exe/",
     art: "heart",
     theme: "cyber",
     image: ""
