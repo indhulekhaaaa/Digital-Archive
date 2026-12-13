@@ -69,7 +69,7 @@ const PROJECTS = [
     buttonText: "OPEN PROJECT",
     art: "star",
     theme: "violet",
-    image: "images/golden-valley.svg"
+    image: "golden-valley.png"
   }
   /* ===== END: GOLDEN VALLEY PROJECT ===== */
   /* ← paste new projects here, e.g.:
