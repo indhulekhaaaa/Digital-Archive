@@ -605,6 +605,21 @@ body::after {
   inset: 0;
   z-index: 1;
 }
+/* ===== START: GOLDEN VALLEY STYLES ===== */
+.card-subtitle { margin: 0 0 8px; font-style: italic; line-height: 1.4; color: var(--rose); }
+.btn-long { text-align: center; line-height: 1.15; }
+.card-source {
+  position: relative;
+  z-index: 2; /* above the clickable-card layer */
+  align-self: center;
+  margin-top: 14px;
+  padding: 6px 10px;
+  font-family: var(--font-pixel);
+  font-size: 1.2rem;
+  letter-spacing: .06em;
+}
+.card-source:hover { color: var(--rose); }
+/* ===== END: GOLDEN VALLEY STYLES ===== */
 .btn-soon {
   cursor: default;
   color: rgba(201, 196, 207, .7);
