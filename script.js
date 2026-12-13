@@ -59,7 +59,19 @@ const PROJECTS = [
     theme: "cyber",
     image: ""
   }
-
+ /* ===== START: GOLDEN VALLEY PROJECT ===== */
+  ,{
+    name: "Golden Valley",
+    category: "Nature",
+    year: "2026",
+    description: "A little animated world where animals run, play and live freely in a beautiful green valley.",
+    url: "https://indhulekhaaaa.github.io/Golden-Vally/",
+    buttonText: "OPEN PROJECT",
+    art: "star",
+    theme: "violet",
+    image: "images/golden-valley.svg"
+  }
+  /* ===== END: GOLDEN VALLEY PROJECT ===== */
   /* ← paste new projects here, e.g.:
   ,{
     name: "My Next Little World",
@@ -225,7 +237,27 @@ function buildCard(project, index) {
     // No URL yet → a calm label instead of a broken link
     card.appendChild(el("span", "btn btn-soon", "COMING SOON"));
   }
-
+/* ===== START: GOLDEN VALLEY CARD EXTRAS ===== */
+  if (project.year) {
+    card.querySelector(".tag").textContent += " · " + project.year;
+  }
+  if (project.subtitle) {
+    card.querySelector(".card-title").after(el("p", "card-subtitle", project.subtitle));
+  }
+  const mainLink = card.querySelector(".btn-open");
+  if (mainLink && project.buttonText) {
+    mainLink.textContent = project.buttonText;
+    mainLink.classList.add("btn-long");
+  }
+  if (hasRealUrl(project.sourceUrl)) {
+    const source = el("a", "card-source", "</> GitHub source");
+    source.href = project.sourceUrl.trim();
+    source.target = "_blank";
+    source.rel = "noopener noreferrer";
+    source.setAttribute("aria-label", "Source code for " + project.name + " on GitHub (opens in a new tab)");
+    card.appendChild(source);
+  }
+  /* ===== END: GOLDEN VALLEY CARD EXTRAS ===== */
   wrap.appendChild(card);
   return wrap;
 }
